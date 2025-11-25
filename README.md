@@ -56,5 +56,3 @@ Reference links
 - SQL file: [Zepto.sql](Zepto.sql)
 - Dataset: [zepto_v2.csv](zepto_v2.csv)
 - Original spreadsheet: [zepto_v1.xlsx](zepto_v1.xlsx)
-
-For quick edits, open the active SQL in the
